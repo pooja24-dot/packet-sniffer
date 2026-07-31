@@ -1,0 +1,4 @@
+desktop.ini
+*.pcap
+__pycache__/
+*.pyc
